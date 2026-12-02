@@ -1,0 +1,84 @@
+{
+  "similar": [],
+  "authors": [
+    {
+      "name": "Shyue Ping Ong",
+      "title": "MatCalc: A Workflow Harness for Materials Property Calculation and Benchmarking",
+      "url": "https://www.semanticscholar.org/paper/fabd69ac17f4054ac56616f75f835aef6ceb56bb",
+      "key": "ARXIV:2611.40407"
+    },
+    {
+      "name": "Shyue Ping Ong",
+      "title": "GeoSaddle: Geometry-Guided Saddle Networks for Periodic Ion Migration",
+      "url": "https://www.semanticscholar.org/paper/618accaa8ed9a79b4b83d88fc532770b9f4ccb08",
+      "key": "ARXIV:2611.37630"
+    },
+    {
+      "name": "Anna T. Bui",
+      "title": "Characterizing adsorption thermodynamics in carbon capture materials: an efficient first-principles approach",
+      "url": "https://www.semanticscholar.org/paper/352e5d9bb899bd84299c2af033241d8308a95c9e",
+      "key": "ARXIV:2611.24759"
+    },
+    {
+      "name": "Olexandr Isayev",
+      "title": "Extending AIMNet2 to Macrocyclic Peptides through Data-Efficient Continual Training",
+      "url": "https://www.semanticscholar.org/paper/7dbbcb229dee8d8c99e34f333d0ace3c430a76a6",
+      "key": "DOI:10.1021/acs.jpca.6c06253"
+    },
+    {
+      "name": "J. Zavadlav",
+      "title": "Chemical Substructure Representations for Hierarchical Learning in Metal-Organic Frameworks",
+      "url": "https://www.semanticscholar.org/paper/0ab02c60deab6b9f6e16a32cdc5d0cbd956b0d46",
+      "key": "ARXIV:2611.38905"
+    },
+    {
+      "name": "Anna T. Bui",
+      "title": "Molecular structure breaks universality in screening behavior of electrolyte solutions",
+      "url": "https://www.semanticscholar.org/paper/183b4b0c5d08bce2461322f68ae080713c0bcb7b",
+      "key": "ARXIV:2611.27955"
+    },
+    {
+      "name": "Lyderic Bocquet",
+      "title": "Stacking-Controlled\nReactivity and Friction of Water\nin Atomic-Scale hBN Channels from First Principles",
+      "url": "https://www.semanticscholar.org/paper/f941dec4214525ee6412c80f08f570a6c6927e25",
+      "key": "DOI:10.1021/acs.jpcc.6c05083"
+    },
+    {
+      "name": "Angelos Michaelides",
+      "title": "Stacking-Controlled\nReactivity and Friction of Water\nin Atomic-Scale hBN Channels from First Principles",
+      "url": "https://www.semanticscholar.org/paper/f941dec4214525ee6412c80f08f570a6c6927e25",
+      "key": "DOI:10.1021/acs.jpcc.6c05083"
+    }
+  ],
+  "other_authors": [
+    "Chris Wolverton",
+    "J\u00f6rg Behler",
+    "Mark Hersam"
+  ],
+  "field_watch": {
+    "self-driving laboratories": [
+      {
+        "title": "Self-driving laboratories in Japan",
+        "url": "https://www.semanticscholar.org/paper/900c3bcd641ba20b42fb5c1599490e8635422653",
+        "key": "DOI:10.1039/d4dd00387j"
+      },
+      {
+        "title": "Self-driving laboratories with artificial intelligence: An overview of process systems engineering perspective",
+        "url": "https://www.semanticscholar.org/paper/3ce8ecf3f4c898fed113fedc99e8b2922e54ef1c",
+        "key": "DOI:10.1016/j.compchemeng.2025.109266"
+      }
+    ],
+    "AI for chemistry": [
+      {
+        "title": "ChEdu: A Guided AI Teaching Assistant for Chemistry Education and Exam Support",
+        "url": "https://www.semanticscholar.org/paper/c10d0987e12caf6bbbfb72848828c43e3502bf3d",
+        "key": "DOI:10.1021/acs.jchemed.5c00036"
+      },
+      {
+        "title": "AI for Manufacturing and Healthcare: a chemistry and engineering perspective",
+        "url": "https://www.semanticscholar.org/paper/9bfc6820e48ff0250e0f0accbb4a33a8572b83af",
+        "key": "ARXIV:2405.01520"
+      }
+    ]
+  }
+}
