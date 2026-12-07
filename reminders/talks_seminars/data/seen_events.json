@@ -1,9 +1,5 @@
 {
   "seen": {
-    "chem:1792512000:Info session: Undergrad certificate in sustainability and energy": "2026-12-04T00:00:00+00:00",
-    "chem:1792515600:Northwestern Chemistry Faculty Seminar: Mercouri Kanatzidis (Faculty Only)": "2026-12-04T00:00:00+00:00",
-    "chem:1792530000:MSE Colloquium - \"Thin film quantum matter: unconventional conventional superconductivity and more\"": "2026-12-04T00:00:00+00:00",
-    "chem:1792612800:Northwestern Chemistry Colloquium: Richard Liu (Harvard)": "2026-12-05T00:00:00+00:00",
     "chem:1793120400:Northwestern Chemistry Faculty Seminar: Veronica Berns (Faculty Only)": "2026-12-11T00:00:00+00:00",
     "chem:1793134800:MSE Colloquium - \"Self-assembly models for complex crystals, magic clusters, and phase transformations\"": "2026-12-11T00:00:00+00:00",
     "chem:1793211300:INQUIRE Seminar: Dana Z. Anderson, Infleqtion": "2026-12-12T00:00:00+00:00",
@@ -204,6 +200,32 @@
     "pip:/event/643615": "2027-01-16T00:00:00+00:00",
     "pip:/event/649047": "2027-01-16T00:00:00+00:00",
     "pip:/event/645177": "2027-01-16T00:00:00+00:00",
-    "pip:/event/649050": "2027-01-16T00:00:00+00:00"
+    "pip:/event/649050": "2027-01-16T00:00:00+00:00",
+    "chem:1797357600:Northwestern Chemistry Faculty Seminar: Rich Schaller (Faculty Only)": "2027-01-29T00:00:00+00:00",
+    "chem:1797454800:Northwestern Chemistry Colloquium: Gary Brudvig (Yale)": "2027-01-30T00:00:00+00:00",
+    "pip:/event/644048": "2027-01-21T00:00:00+00:00",
+    "pip:/event/649142": "2027-01-21T00:00:00+00:00",
+    "pip:/event/649134": "2027-01-21T00:00:00+00:00",
+    "pip:/event/649015": "2027-01-21T00:00:00+00:00",
+    "pip:/event/649107": "2027-01-21T00:00:00+00:00",
+    "pip:/event/648895": "2027-01-21T00:00:00+00:00",
+    "pip:/event/648623": "2027-01-21T00:00:00+00:00",
+    "pip:/event/644049": "2027-01-22T00:00:00+00:00",
+    "pip:/event/649143": "2027-01-22T00:00:00+00:00",
+    "pip:/event/649135": "2027-01-22T00:00:00+00:00",
+    "pip:/event/647856": "2027-01-22T00:00:00+00:00",
+    "pip:/event/648747": "2027-01-22T00:00:00+00:00",
+    "pip:/event/647870": "2027-01-22T00:00:00+00:00",
+    "pip:/event/649118": "2027-01-22T00:00:00+00:00",
+    "pip:/event/644050": "2027-01-23T00:00:00+00:00",
+    "pip:/event/649144": "2027-01-23T00:00:00+00:00",
+    "pip:/event/649136": "2027-01-23T00:00:00+00:00",
+    "pip:/event/649017": "2027-01-23T00:00:00+00:00",
+    "pip:/event/646271": "2027-01-23T00:00:00+00:00",
+    "pip:/event/645581": "2027-01-23T00:00:00+00:00",
+    "pip:/event/645593": "2027-01-23T00:00:00+00:00",
+    "pip:/event/649119": "2027-01-23T00:00:00+00:00",
+    "pip:/event/648640": "2027-01-23T00:00:00+00:00",
+    "pip:/event/649288": "2027-01-23T00:00:00+00:00"
   }
 }
