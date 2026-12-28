@@ -1,29 +1,6 @@
 {
   "seen": {
-    "chem:1794333600:Northwestern Chemistry Faculty Seminar: Shana Kelley (Faculty Only)": "2026-12-25T00:00:00+00:00",
-    "chem:1794376800:The AI-Energy-Compute Nexus: Accelerating Energy Innovation and Impact": "2026-12-26T00:00:00+00:00",
-    "chem:1794430800:Northwestern Chemistry Colloquium: Gerrit Christenson and Cathy Kexin Zhang (Northwestern)": "2026-12-26T00:00:00+00:00",
     "chem:1795035600:Northwestern Chemistry Colloquium: Josh Figueroa (UCSD)": "2027-01-02T00:00:00+00:00",
-    "pip:/event/644020": "2026-12-24T00:00:00+00:00",
-    "pip:/event/647608": "2026-12-24T00:00:00+00:00",
-    "pip:/event/645810": "2026-12-24T00:00:00+00:00",
-    "pip:/event/645762": "2026-12-24T00:00:00+00:00",
-    "pip:/event/643670": "2026-12-24T00:00:00+00:00",
-    "pip:/event/646951": "2026-12-24T00:00:00+00:00",
-    "pip:/event/646196": "2026-12-24T00:00:00+00:00",
-    "pip:/event/643700": "2026-12-24T00:00:00+00:00",
-    "pip:/event/647034": "2026-12-24T00:00:00+00:00",
-    "pip:/event/648107": "2026-12-24T00:00:00+00:00",
-    "pip:/event/644629": "2026-12-24T00:00:00+00:00",
-    "pip:/event/645566": "2026-12-24T00:00:00+00:00",
-    "pip:/event/648144": "2026-12-24T00:00:00+00:00",
-    "pip:/event/644295": "2026-12-24T00:00:00+00:00",
-    "pip:/event/646920": "2026-12-24T00:00:00+00:00",
-    "pip:/event/647661": "2026-12-24T00:00:00+00:00",
-    "pip:/event/645845": "2026-12-24T00:00:00+00:00",
-    "pip:/event/645182": "2026-12-24T00:00:00+00:00",
-    "pip:/event/648171": "2026-12-24T00:00:00+00:00",
-    "pip:/event/647874": "2026-12-24T00:00:00+00:00",
     "chem:1794952800:MSE Colloquium - \"Building with Biology: Biomimetic and Living Materials for the Built Environment\"": "2027-01-01T00:00:00+00:00",
     "chem:1795197600:CCSS Student Seminar Series: Benjamin Barrios Cerda and James Ho": "2027-01-04T00:00:00+00:00",
     "pip:/event/644027": "2026-12-31T00:00:00+00:00",
@@ -187,6 +164,11 @@
     "pip:/event/647390": "2027-02-22T00:00:00+00:00",
     "pip:/event/644279": "2027-02-22T00:00:00+00:00",
     "pip:/event/649758": "2027-02-22T00:00:00+00:00",
-    "pip:/event/644840": "2027-02-22T00:00:00+00:00"
+    "pip:/event/644840": "2027-02-22T00:00:00+00:00",
+    "chem:1799172000:Northwestern Chemistry Faculty Seminar: James Gaynor (Faculty Only)": "2027-02-19T00:00:00+00:00",
+    "chem:1799269200:Northwestern Chemistry Colloquium: Cathy Murphy (UIUC)": "2027-02-20T00:00:00+00:00",
+    "pip:/event/649948": "2027-02-19T00:00:00+00:00",
+    "pip:/event/649937": "2027-02-21T00:00:00+00:00",
+    "pip:/event/649961": "2027-02-21T00:00:00+00:00"
   }
 }
