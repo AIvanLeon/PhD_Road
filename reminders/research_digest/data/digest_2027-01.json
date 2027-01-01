@@ -1,0 +1,75 @@
+{
+  "similar": [
+    {
+      "title": "Atomistic simulations of electrochemical systems with machine learning potentials",
+      "url": "https://www.semanticscholar.org/paper/7fbcc05c6593b1d4d6ee1c66eb93ecf01bf60df2",
+      "key": "DOI:10.1016/j.electacta.2026.150555"
+    },
+    {
+      "title": "Constant Potential Electrochemistry with Multiscale Quantum Mechanical / Machine Learning Simulations",
+      "url": "https://www.semanticscholar.org/paper/323bb41873ebe0ab44c95546089f71d005f599d8",
+      "key": "DOI:10.21203/rs.3.rs-9960795/v1"
+    },
+    {
+      "title": "Scalable Wannier Hamiltonian learning with long-range electrostatics for dynamically disordered materials",
+      "url": "https://www.semanticscholar.org/paper/a263c111329733c43acddd0a22a8d6e99f490b16",
+      "key": "DOI:10.48550/arxiv.2612.30008"
+    },
+    {
+      "title": "A linear-scaling charge-aware foundation potential for atomistic simulations",
+      "url": "https://www.semanticscholar.org/paper/ca0bfe493b30583a9a0e224867971a715f320680",
+      "key": "DOI:10.1038/s43588-026-01074-x"
+    },
+    {
+      "title": "Explicit Long-Range Electrostatics in GRACE via Learned Born Effective Charges",
+      "url": "https://www.semanticscholar.org/paper/281fa3717d3faaaa8229c412dc927ed49c054cd9",
+      "key": "DOI:10.48550/arxiv.2612.36891"
+    }
+  ],
+  "authors": [
+    {
+      "name": "Shyue Ping Ong",
+      "title": "Machine Learning Interatomic Potentials for Accurate, Large-Scale Simulations of Materials.",
+      "url": "https://www.semanticscholar.org/paper/7a47785c66c8e361c425280ae592139b2f96a7d6",
+      "key": "DOI:10.1021/acs.chemrev.6c00401"
+    },
+    {
+      "name": "Anna T. Bui",
+      "title": "Conducting electrodes in neural classical density functional theory",
+      "url": "https://www.semanticscholar.org/paper/9c85bc5f6d9a065491190675704ebd87f5d4d0c1",
+      "key": "ARXIV:2612.06648"
+    },
+    {
+      "name": "Angelos Michaelides",
+      "title": "What is the best density functional for adsorption? Assessment on CADS36",
+      "url": "https://www.semanticscholar.org/paper/0a8a6343329d57fdb3f13c542932574ef33dc4a3",
+      "key": "DOI:10.48550/arxiv.2612.37047"
+    }
+  ],
+  "other_authors": [
+    "Chris Wolverton",
+    "J\u00f6rg Behler",
+    "Lyderic Bocquet",
+    "M. Parinello",
+    "Maria K. Chan",
+    "Mark Hersam",
+    "Olexandr Isayev",
+    "Richard Schaller"
+  ],
+  "field_watch": {
+    "self-driving laboratories": [
+      {
+        "title": "Localization, inspection, and reasoning (LIRA) module for autonomous workflows in self-driving laboratories",
+        "url": "https://www.semanticscholar.org/paper/f7be0f964c015171a7089a308d3aa8a553124785",
+        "key": "DOI:10.1038/s42004-025-01770-1"
+      }
+    ],
+    "AI for chemistry": [
+      {
+        "title": "AI for food chemistry: Artificial intelligence (AI)-enabled efficient analysis methods and applications in food chemistry.",
+        "url": "https://www.semanticscholar.org/paper/45bf4d1f67fc4c42cc136be026a09611fd00076a",
+        "key": "DOI:10.1016/j.foodchem.2025.147338"
+      }
+    ]
+  }
+}
